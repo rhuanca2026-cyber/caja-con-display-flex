@@ -1,0 +1,38 @@
+*{
+    border: 2px solid blue;
+}
+header{
+    width: 200px;
+    border: 2px solid blue;
+    padding: 20px;
+}
+nav{
+    width: 160px;
+    padding: 20px;
+}
+main{
+    width: 200px;
+    padding: 20px;
+    display: flex;
+}
+div{
+    width: 80px;
+    flex: 3;
+}
+section{
+    width: 60px;
+    padding: 20px;
+}
+article{
+    width: 25px;
+    padding: 20px;
+}
+aside{
+    flex: 1;
+    width: 80px;
+    padding: 20px;
+}
+footer{
+    width: 200px;
+    padding: 20px;
+}
